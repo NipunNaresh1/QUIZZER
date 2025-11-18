@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Quiz - Admin</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div>
+          <div class="title">Create Quiz (Creator)</div>
+          <div class="subtitle">Create or select a quiz, then add questions with four options and mark the correct answer</div>
+        </div>
+        <div class="nav">
+          <a class="button secondary" href="quiz.html">Go to Quiz (Admin)</a>
+          <button id="seedSamplesBtn" class="button secondary" type="button">Add Sample Quizzes</button>
+          <button id="themeToggle" class="button secondary" type="button">Toggle Theme</button>
+          <button id="logoutBtn" class="button danger">Logout</button>
+        </div>
+      </div>
+
+      <div class="notice" id="currentQuizBar" style="margin-bottom:10px; display:none"></div>
+
+      <form id="quizMetaForm" class="row" style="margin-bottom:10px">
+        <div>
+          <label for="quizName">New Quiz Name</label>
+          <input id="quizName" type="text" placeholder="e.g., JavaScript Basics" />
+        </div>
+        <div style="align-self:end">
+          <button class="button success" type="submit">Create Quiz</button>
+        </div>
+      </form>
+
+      <div class="row" style="margin-bottom:10px">
+        <div>
+          <label for="quizSelect">Select Existing Quiz</label>
+          <select id="quizSelect"></select>
+        </div>
+        <div style="align-self:end">
+          <button id="chooseQuizBtn" class="button" type="button">Use Selected</button>
+        </div>
+      </div>
+
+      <form id="questionForm">
+        <label for="questionText">Question</label>
+        <textarea id="questionText" rows="3" placeholder="Enter your question"></textarea>
+
+        <div class="row">
+          <div>
+            <label for="opt1">Option 1</label>
+            <input id="opt1" type="text" placeholder="Option 1" />
+          </div>
+          <div>
+            <label for="opt2">Option 2</label>
+            <input id="opt2" type="text" placeholder="Option 2" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label for="opt3">Option 3</label>
+            <input id="opt3" type="text" placeholder="Option 3" />
+          </div>
+          <div>
+            <label for="opt4">Option 4</label>
+            <input id="opt4" type="text" placeholder="Option 4" />
+          </div>
+        </div>
+
+        <label for="correct">Correct Answer</label>
+        <select id="correct">
+          <option value="0">Option 1</option>
+          <option value="1">Option 2</option>
+          <option value="2">Option 3</option>
+          <option value="3">Option 4</option>
+        </select>
+
+        <div id="formMsg" class="success" style="display:none;margin-top:10px"></div>
+        <div id="formErr" class="error" style="display:none;margin-top:10px"></div>
+
+        <div class="footer">
+          <button class="button" type="submit">Add Question</button>
+          <div class="small">Questions are saved locally in your browser.</div>
+        </div>
+      </form>
+
+      <hr style="border-color:rgba(255,255,255,0.08); margin:18px 0"/>
+
+      <div>
+        <div class="title" style="font-size:18px">Current Questions</div>
+        <div id="questionsList" class="list" style="margin-top:10px"></div>
+        <div class="footer">
+          <button id="clearAll" class="button danger" type="button">Clear All</button>
+          <a class="button secondary" href="quiz.html">Start Quiz as User</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/theme.js"></script>
+  <script type="module" src="assets/js/admin.js"></script>
+</body>
+</html>

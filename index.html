@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App - Login</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div>
+          <div class="title">Welcome to the Quiz App</div>
+          <div class="subtitle">Login as <strong>creator</strong> to build quizzes or <strong>quizzer</strong> to play them</div>
+        </div>
+        <div class="nav">
+          <button id="themeToggle" class="button secondary" type="button">Toggle Theme</button>
+        </div>
+      </div>
+
+      <form id="loginForm">
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Enter username (creator or admin)" autocomplete="username" />
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password" autocomplete="current-password" />
+
+        <div style="margin-top:10px">
+          <label style="margin-bottom:6px; display:block;">Login as</label>
+          <div class="row" style="gap:8px">
+            <label class="option" style="flex:0 0 auto; padding:8px 12px">
+              <input type="radio" name="roleChoice" value="creator" /> Creator
+            </label>
+            <label class="option" style="flex:0 0 auto; padding:8px 12px">
+              <input type="radio" name="roleChoice" value="quizzer" /> Quizzer
+            </label>
+          </div>
+        </div>
+
+        <div id="loginError" class="error" style="display:none;margin-top:10px"></div>
+
+        <div class="footer">
+          <button class="button" type="submit">Login</button>
+          <div class="small">Try creator/creator123 or quizzer/quizzer123</div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/theme.js"></script>
+  <script type="module" src="assets/js/auth.js"></script>
+</body>
+</html>

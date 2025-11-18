@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="quiz-page">
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div>
+          <div class="title">Take the Quiz (Quizzer)</div>
+          <div class="subtitle">Answer each question, then click Next</div>
+        </div>
+        <div class="nav">
+          <a class="button secondary" href="create-quiz.html">Creator</a>
+          <button id="logoutBtn" class="button danger">Logout</button>
+        </div>
+      </div>
+
+      <div id="chooser" style="margin-bottom:12px">
+        <div class="subtitle" style="margin-bottom:6px">Choose a quiz to begin</div>
+        <div id="quizList" class="list"></div>
+      </div>
+
+      <div id="empty" class="notice" style="display:none"></div>
+
+      <div id="quizBox" style="display:none">
+        <div id="qHeader" style="margin-bottom:10px" class="small"></div>
+        <div id="qText" style="font-weight:700; margin-bottom:10px"></div>
+        <div id="options" class="list"></div>
+        <div class="footer">
+          <button id="nextBtn" class="button" type="button">Next</button>
+          <div class="small" id="progress"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/quiz.js"></script>
+</body>
+</html>
